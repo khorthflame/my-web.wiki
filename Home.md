@@ -1,0 +1,3 @@
+Welcome to the my-web wiki!
+   It should be noticed that the Internet could provide you with a subtle method. To make the complete banner function,you need to clone the first pic and add it to the last one.By this,when the final pic's banner comes you can achieve a complete circulation.
+   By the way the CSS function and animate function should be used correctly and comprehensively.The CSS function could make effort very quickly and it makes it possible that the banner function was no delay in people's eyes. Make full use of the clone() and insertxx() to make different function. 
