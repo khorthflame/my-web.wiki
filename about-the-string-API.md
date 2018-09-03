@@ -1,0 +1,2 @@
+   The RegExp must be written correctly,be careful of the string and variables,the '' is a symbol of string,when creating the RegExp, the attributes should be added ''.
+   The substring() doesn't change the original string,if you want to console the changed string,please not console the original string.Substring(0,1) and substring(0) is very useful in creating a new str.the two can be connected after changing the first letter.
